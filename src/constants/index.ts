@@ -1,0 +1,2 @@
+export { ALGORITHM_METADATA, DEFAULT_HASH_ALGORITHM, HASH_ALGORITHMS } from './algorithms';
+export { MAX_HISTORY_ITEMS, STORAGE_KEYS } from './storage';
